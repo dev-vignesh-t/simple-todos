@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.bg-container {
+  background-color: #ffc2a0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width:90% ;
+}
+.heading {
+  color: #ff8542;
+  font-family: 'Roboto';
+  font-size: 40px;
+  font-weight: bold;
+}
+.list-container {
+  list-style-type: none;
+}
